@@ -40,6 +40,13 @@
     "minimatch@^3": {
       "brace-expansion": "^1.1.21"
     },
-    "picomatch@^2": "^2.3.2"
+    "picomatch@^2": "^2.3.2",
+    "sucrase": {
+      "glob": "13.0.7"
+    },
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "11.0.1"
+    },
+    "minimatch@^10": "11.0.1"
   }
 }
